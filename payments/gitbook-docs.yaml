@@ -8,10 +8,10 @@ site:
       path: docs
       default: true
       content:
-        directory: ./docs
+        directory: ./Foundations
     - type: space
       key: space-2
-      title: Landing Page
+      title: Sources
       path: landing-page
       content:
-        directory: ./landing-page
+        directory: ./Sources
