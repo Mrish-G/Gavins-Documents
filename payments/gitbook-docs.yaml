@@ -5,7 +5,14 @@ site:
     - type: space
       key: space-1
       title: Payments
-      path: payments
+      path: docs
       default: true
       content:
-        directory: ./payments
+        directory: ./docs
+    - type: space
+      key: space-2
+      title: Landing Page
+      path: landing-page
+      draft: true
+      content:
+        directory: ./landing-page
