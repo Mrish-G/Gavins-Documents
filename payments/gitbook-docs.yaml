@@ -4,7 +4,7 @@ site:
   structure:
     - type: space
       key: space-1
-      title: Payments
+      title: Foundations
       path: docs
       default: true
       content:
@@ -13,6 +13,5 @@ site:
       key: space-2
       title: Landing Page
       path: landing-page
-      draft: true
       content:
         directory: ./landing-page
